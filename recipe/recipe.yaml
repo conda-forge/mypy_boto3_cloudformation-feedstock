@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: mypy_boto3_cloudformation
-  version: "1.44.15"
+  version: "1.44.22"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/${{ name }}-${{ version }}.tar.gz
-  sha256: 2406cf9e014bde7f7d588c2c0ded425fa84c1f56cd49495a68411c2a1d89169c
+  sha256: 55bfe87dcaf6e7a71772370d8f1b06c3f1f34c4c30d6f9360422626598678cd0
 
 build:
   number: 0
